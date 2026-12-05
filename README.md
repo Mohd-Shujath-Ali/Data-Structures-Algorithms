@@ -106,12 +106,18 @@ Feel free to explore, suggest improvements, or collaborate!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0073-set-matrix-zeroes/) | Medium |
+| [0560-subarray-sum-equals-k](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0073-set-matrix-zeroes/) | Medium |
+| [0560-subarray-sum-equals-k](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0073-set-matrix-zeroes/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium |
 <!---LeetCode Topics End-->
