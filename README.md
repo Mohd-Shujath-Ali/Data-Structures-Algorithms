@@ -159,4 +159,16 @@ Feel free to explore, suggest improvements, or collaborate!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0056-merge-intervals/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/1021-remove-outermost-parentheses/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/1021-remove-outermost-parentheses/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/1021-remove-outermost-parentheses/) | Easy |
 <!---LeetCode Topics End-->
