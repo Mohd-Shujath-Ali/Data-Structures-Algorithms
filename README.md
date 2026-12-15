@@ -105,6 +105,7 @@ Feel free to explore, suggest improvements, or collaborate!
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0018-4sum/) | Medium |
 | [0056-merge-intervals](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0056-merge-intervals/) | Medium |
@@ -162,6 +163,7 @@ Feel free to explore, suggest improvements, or collaborate!
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/0014-longest-common-prefix/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/1021-remove-outermost-parentheses/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/1903-largest-odd-number-in-string/) | Easy |
 ## Stack
@@ -180,4 +182,8 @@ Feel free to explore, suggest improvements, or collaborate!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/1903-largest-odd-number-in-string/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
