@@ -119,6 +119,7 @@ Feel free to explore, suggest improvements, or collaborate!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0073-set-matrix-zeroes/) | Medium |
+| [0205-isomorphic-strings](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/0205-isomorphic-strings/) | Easy |
 | [0229-majority-element-ii](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0229-majority-element-ii/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium |
 ## Matrix
@@ -164,6 +165,7 @@ Feel free to explore, suggest improvements, or collaborate!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/0014-longest-common-prefix/) | Easy |
+| [0205-isomorphic-strings](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/0205-isomorphic-strings/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/1021-remove-outermost-parentheses/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/1903-largest-odd-number-in-string/) | Easy |
 ## Stack
