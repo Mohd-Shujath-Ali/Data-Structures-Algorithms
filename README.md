@@ -190,6 +190,7 @@ Feel free to explore, suggest improvements, or collaborate!
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0050-powx-n](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0050-powx-n/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Easy/1903-largest-odd-number-in-string/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -215,4 +216,8 @@ Feel free to explore, suggest improvements, or collaborate!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0451-sort-characters-by-frequency/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0050-powx-n](https://github.com/Mohd-Shujath-Ali/Data-Structures-Algorithms/tree/main/LeetCode/Medium/0050-powx-n/) | Medium |
 <!---LeetCode Topics End-->
